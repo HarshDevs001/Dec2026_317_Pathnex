@@ -1,0 +1,9 @@
+What I did today:
+1 Hr - Linux Practice
+30 min - Coding Practice
+1 Hr - English Practice
+30 min - Git Command revision
+2 Hr - Docker Revision
+2 Hr - Kubernetes Notes Revision
+1 Hr - Linux & Bash revision
+1 Hr - AWS revision
